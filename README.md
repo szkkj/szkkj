@@ -1,7 +1,7 @@
 <h1 align="center">console.log("Hello World!")</h1>
 
 <p align="center">
-Eu não diria que sou um "desenvolvedor" ainda, eu diria um estagiário. Faco faculdade de ADS pela Cruzeiro do Sul e em breve, iniciarei mais uma em Eng. de Software, já que é algo que amo. Tenho focado em automações (principalmente no whatsapp e telegram) e sites. Um dos meus maiores projetos é:a <a href="https://raikkencore.com.br" target="_blank"><strong>Raikken Core</strong></a> | 
+Eu não diria que sou um "desenvolvedor" ainda, eu diria um estagiário. Faço faculdade de ADS pela Cruzeiro do Sul e em breve, iniciarei mais uma em Eng. de Software, já que é algo que amo. Tenho focado em automações (principalmente no whatsapp e telegram) e sites. Um dos meus maiores projetos é:a <a href="https://raikkencore.com.br" target="_blank"><strong>Raikken Core</strong></a> | 
 <a href="https://wa.me/559292678251" target="_blank"><strong>📞 Contato comercial</strong></a>
 </p>
   
@@ -49,8 +49,8 @@ Eu não diria que sou um "desenvolvedor" ainda, eu diria um estagiário. Faco fa
 | Subaru-Base | 🟢 Público / Open Source |
 | Finn Bot | 🟣 Comercial / Aluguel |
 | Raikken-Host | 🟡 Disponível para clientes |
-| Raikken-Api | 🔴 Em hiato |
-| Bots customizados | 🟢 Consultoria ativa |
+| Raikken-Api | 🟡 Disponível para clientes |
+| Bots customizados | 🟣 Consultoria ativa |
 
 > 💼 **Para negócios:** Entre em contato via WhatsApp para orçamentos de bots customizados ou planos do Finn Bot.
 
